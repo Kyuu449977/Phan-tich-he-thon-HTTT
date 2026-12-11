@@ -1,0 +1,27 @@
+<mxfile host="app.diagrams.net" modified="2026-12-11T07:30:00.000Z" agent="SportGear-Generator" version="24.7.17">
+  <diagram id="Nhom12_SportGear_StateMachine_DonHang.drawio" name="State Machine DonHang">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="st_init" value="" style="ellipse;fillColor=#0f172a;strokeColor=#0f172a;" vertex="1" parent="1"><mxGeometry x="45" y="192" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell id="st_moi" value="MOI_TAO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="130" y="180" width="140" height="54" as="geometry" /></mxCell>
+        <mxCell id="st_cho" value="CHO_THANH_TOAN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="360" y="180" width="175" height="54" as="geometry" /></mxCell>
+        <mxCell id="st_datt" value="DA_THANH_TOAN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="635" y="180" width="175" height="54" as="geometry" /></mxCell>
+        <mxCell id="st_giao" value="DANG_GIAO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="900" y="180" width="150" height="54" as="geometry" /></mxCell>
+        <mxCell id="st_ht" value="HOAN_THANH" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1110" y="180" width="140" height="54" as="geometry" /></mxCell>
+        <mxCell id="st_huy" value="DA_HUY" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="635" y="390" width="155" height="54" as="geometry" /></mxCell>
+        <mxCell id="st_final" value="" style="ellipse;shape=doubleEllipse;fillColor=#0f172a;strokeColor=#0f172a;" vertex="1" parent="1"><mxGeometry x="1165" y="397" width="30" height="30" as="geometry" /></mxCell>
+        <mxCell id="sm1" value="" style="endArrow=block;html=1;" edge="1" parent="1" source="st_init" target="st_moi"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm2" value="xacNhanDatHang [conTonKho]" style="endArrow=block;html=1;" edge="1" parent="1" source="st_moi" target="st_cho"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm3" value="thanhToanThanhCong [giaoDichHopLe]" style="endArrow=block;html=1;" edge="1" parent="1" source="st_cho" target="st_datt"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm4" value="banGiaoVanChuyen [daDongGoi]" style="endArrow=block;html=1;" edge="1" parent="1" source="st_datt" target="st_giao"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm5" value="giaoThanhCong" style="endArrow=block;html=1;" edge="1" parent="1" source="st_giao" target="st_ht"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm6" value="huyDon / quaHan15Phut [chuaThanhToan] / hoanTonKho()" style="endArrow=block;html=1;" edge="1" parent="1" source="st_cho" target="st_huy"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm7" value="yeuCauHuy [chuaXuatKho] / hoanTien() &amp; hoanTonKho()" style="endArrow=block;html=1;" edge="1" parent="1" source="st_datt" target="st_huy"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm8" value="" style="endArrow=block;html=1;" edge="1" parent="1" source="st_ht" target="st_final"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sm9" value="" style="endArrow=block;html=1;" edge="1" parent="1" source="st_huy" target="st_final"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

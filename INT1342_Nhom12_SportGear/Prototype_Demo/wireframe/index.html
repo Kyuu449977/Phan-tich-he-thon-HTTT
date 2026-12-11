@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SportGear — Wireframe Tương Tác (UC1 & UC2)</title>
+<style>
+  :root { --bg:#f8fafc; --card:#ffffff; --border:#cbd5e1; --ink:#0f172a; --muted:#475569; --primary:#1d4ed8; --err:#b91c1c; --ok:#15803d; }
+  * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+  body { margin: 0; background: var(--bg); color: var(--ink); }
+  header { background: #0f172a; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+  .badge { background: #1e293b; border: 1px solid #475569; padding: 4px 10px; border-radius: 6px; font-size: 12px; }
+  .container { max-width: 1040px; margin: 24px auto; padding: 0 16px; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .tab { padding: 9px 14px; border: 1px solid var(--border); background: #fff; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 13px; }
+  .tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .wire-box { background: var(--card); border: 2px dashed #64748b; border-radius: 10px; padding: 24px; min-height: 440px; }
+  .grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px; }
+  .panel { border: 1.5px solid var(--border); border-radius: 8px; padding: 16px; background: #fcfcfd; }
+  h2 { margin: 0 0 12px; font-size: 18px; }
+  h3 { margin: 0 0 10px; font-size: 14px; text-transform: uppercase; color: var(--muted); }
+  .item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+  .row { display: flex; justify-content: space-between; margin: 8px 0; font-size: 14px; }
+  .total { font-weight: 700; font-size: 16px; border-top: 2px solid var(--ink); padding-top: 10px; margin-top: 10px; }
+  input, select { width: 100%; padding: 9px 10px; border: 1.5px solid #94a3b8; border-radius: 6px; margin: 6px 0 12px; font-size: 14px; }
+  .btn { padding: 10px 16px; border: none; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 14px; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-outline { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
+  .btn-danger { background: var(--err); color: #fff; }
+  .alert { padding: 12px 14px; border-radius: 6px; margin-bottom: 14px; font-size: 13.5px; font-weight: 600; }
+  .alert-err { background: #fee2e2; color: #7f1d1d; border: 1px solid #f87171; }
+  .alert-ok { background: #dcfce7; color: #14532d; border: 1px solid #4ade80; }
+  .alert-warn { background: #fef3c7; color: #78350f; border: 1px solid #fbbf24; }
+  .pay-opt { border: 1.5px solid var(--border); padding: 12px; border-radius: 6px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; cursor: pointer; }
+  .pay-opt.sel { border-color: var(--primary); background: #eff6ff; }
+  .step-note { margin-top: 14px; font-size: 12.5px; color: var(--muted); background: #f1f5f9; padding: 10px 12px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <div><strong>SPORTGEAR</strong> — Wireframe Low-Fidelity (UC1 &amp; UC2)</div>
+  <div class="badge">INT 1342 • Nhóm 12</div>
+</header>
+
+<div class="container">
+  <div class="tabs">
+    <button class="tab active" onclick="showStep(1)">Bước 1: Giỏ hàng &amp; Đặt hàng (UC1)</button>
+    <button class="tab" onclick="showStep(2)">Bước 2: Áp mã giảm giá (UC1 - Extend)</button>
+    <button class="tab" onclick="showStep(3)">Bước 3: Ngoại lệ Hết hàng / Sai mã (UC1 - E1/A1)</button>
+    <button class="tab" onclick="showStep(4)">Bước 4: Chọn phương thức Thanh toán (UC2)</button>
+    <button class="tab" onclick="showStep(5)">Bước 5: Xác nhận Thành công / Thất bại (UC2)</button>
+  </div>
+
+  <div class="wire-box" id="screen"></div>
+</div>
+
+<script>
+const screens = {
+  1: `
+    <h2>[ManHinhDatHang] Bước 1: Kiểm tra Giỏ hàng &amp; Thông tin giao nhận</h2>
+    <div class="grid">
+      <div class="panel">
+        <h3>Sản phẩm trong giỏ (BienTheSanPham)</h3>
+        <div class="item"><div><strong>Giày Chạy Bộ Nike Pegasus 41</strong><br><small>Size: 42 | Màu: Đen-Trắng | Tồn: 8</small></div><div>2.850.000 đ × 1</div></div>
+        <div class="item"><div><strong>Vợt Cầu Lông Yonex Astrox 88D</strong><br><small>Thông số: 4U-G5 | Màu: Đỏ | Tồn: 3</small></div><div>3.600.000 đ × 1</div></div>
+        <label>Địa chỉ giao hàng (*)</label>
+        <input type="text" value="Số 96A Trần Phú, Hà Đông, Hà Nội">
+      </div>
+      <div class="panel">
+        <h3>Tóm tắt đơn hàng</h3>
+        <div class="row"><span>Tạm tính:</span><span>6.450.000 đ</span></div>
+        <div class="row"><span>Giảm giá (Voucher):</span><span>0 đ</span></div>
+        <div class="row total"><span>Tổng thanh toán:</span><span>6.450.000 đ</span></div>
+        <div style="margin-top:16px; display:flex; gap:8px;">
+          <button class="btn btn-outline" onclick="showStep(2)">Nhập mã giảm giá</button>
+          <button class="btn btn-primary" onclick="showStep(4)">Đặt hàng ngay</button>
+        </div>
+      </div>
+    </div>
+    <div class="step-note"><strong>Truy vết UC1:</strong> KhachHang xác nhận giỏ hàng, nhập địa chỉ → DatHangController kiểm tra tồn kho an toàn.</div>
+  `,
+  2: `
+    <h2>[ManHinhDatHang] Bước 2: Áp mã giảm giá (&lt;&lt;extend&gt;&gt; Voucher)</h2>
+    <div class="alert alert-ok">✓ Đã áp dụng mã <strong>SPORT10</strong> (Giảm 10% tối đa 500.000 đ cho đơn từ 2.000.000 đ).</div>
+    <div class="grid">
+      <div class="panel">
+        <h3>Mã khuyến mãi (MaGiamGia)</h3>
+        <label>Nhập mã Voucher</label>
+        <div style="display:flex; gap:8px;">
+          <input type="text" value="SPORT10" style="margin:0;">
+          <button class="btn btn-outline">Áp dụng</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Tóm tắt sau giảm giá</h3>
+        <div class="row"><span>Tạm tính:</span><span>6.450.000 đ</span></div>
+        <div class="row" style="color:var(--ok);"><span>Giảm giá (SPORT10):</span><span>- 500.000 đ</span></div>
+        <div class="row total"><span>Tổng thanh toán:</span><span>5.950.000 đ</span></div>
+        <button class="btn btn-primary" style="width:100%; margin-top:14px;" onclick="showStep(4)">Xác nhận tạo đơn &amp; Thanh toán</button>
+      </div>
+    </div>
+    <div class="step-note"><strong>Truy vết UC1 (Luồng thay thế A1):</strong> MaGiamGia.kiemTraHopLe() trả về hợp lệ → DonHang tạo ở trạng thái <code>CHO_THANH_TOAN</code>.</div>
+  `,
+  3: `
+    <h2>[ManHinhDatHang] Bước 3: Xử lý Luồng Ngoại lệ (E1: Hết tồn kho / E2: Mã không hợp lệ)</h2>
+    <div class="alert alert-err">✕ Lỗi E1 (Hết tồn kho): Sản phẩm "Vợt Cầu Lông Yonex Astrox 88D (4U-G5)" hiện chỉ còn 0 sản phẩm do vừa có khách khác đặt hết. Vui lòng điều chỉnh giỏ hàng.</div>
+    <div class="alert alert-warn">⚠ Lỗi A1 (Voucher không hợp lệ): Mã "HEHE2025" đã hết hạn sử dụng hoặc chưa đạt giá trị đơn tối thiểu.</div>
+    <div class="panel">
+      <button class="btn btn-outline" onclick="showStep(1)">← Quay lại chỉnh sửa Giỏ hàng</button>
+    </div>
+    <div class="step-note"><strong>Truy vết UC1:</strong> Rollback transaction giữ tồn kho, không tạo DonHang; hiển thị thông báo lỗi rõ ràng trên ManHinhDatHang.</div>
+  `,
+  4: `
+    <h2>[ManHinhThanhToan] Bước 4: Chọn Phương thức Thanh toán (UC2 — Khái quát hóa)</h2>
+    <div class="grid">
+      <div class="panel">
+        <h3>Đơn hàng #DH20261211-001 (CHO_THANH_TOAN)</h3>
+        <div class="pay-opt sel"><input type="radio" name="p" checked style="width:auto;margin:0;"> <strong>Ví điện tử VNPay (QR / Thẻ nội địa)</strong></div>
+        <div class="pay-opt"><input type="radio" name="p" style="width:auto;margin:0;"> <strong>Ví điện tử MoMo</strong></div>
+        <div class="pay-opt"><input type="radio" name="p" style="width:auto;margin:0;"> <strong>Thanh toán khi nhận hàng (COD)</strong></div>
+      </div>
+      <div class="panel">
+        <h3>Chi tiết giao dịch</h3>
+        <div class="row"><span>Mã đơn hàng:</span><strong>DH20261211-001</strong></div>
+        <div class="row"><span>Số tiền cần trả:</span><strong>5.950.000 đ</strong></div>
+        <div style="margin-top:16px; display:flex; flex-direction:column; gap:8px;">
+          <button class="btn btn-primary" onclick="showStep(5)">Tiến hành thanh toán (Thành công)</button>
+          <button class="btn btn-danger" onclick="showFail()">Mô phỏng Giao dịch Thất bại (E1)</button>
+        </div>
+      </div>
+    </div>
+    <div class="step-note"><strong>Truy vết UC2:</strong> PaymentGatewayFactory chọn lớp cài đặt tương ứng (VnPayGateway / MoMoGateway / CodPaymentHandler) và chuyển hướng cổng thanh toán.</div>
+  `,
+  5: `
+    <h2>[ManHinhThanhToan] Bước 5: Xác nhận Thanh toán Thành công (Happy Path)</h2>
+    <div class="alert alert-ok">✓ Thanh toán thành công qua VNPay! Mã giao dịch: <strong>VNP-99817263</strong>.</div>
+    <div class="panel">
+      <div class="row"><span>Mã đơn hàng:</span><strong>DH20261211-001</strong></div>
+      <div class="row"><span>Trạng thái đơn hàng:</span><strong style="color:var(--ok);">DA_THANH_TOAN</strong></div>
+      <div class="row"><span>Số tiền đã thanh toán:</span><strong>5.950.000 đ</strong></div>
+      <p style="font-size:13px; color:var(--muted);">Hệ thống đã gửi thông báo cho bộ phận kho chuẩn bị xuất hàng.</p>
+      <button class="btn btn-outline" onclick="showStep(1)">Tạo đơn hàng mới</button>
+    </div>
+    <div class="step-note"><strong>Truy vết UC2:</strong> Webhook xác thực chữ ký hợp lệ → ThanhToan.xacNhanGiaoDich() → DonHang.capNhatTrangThai(DA_THANH_TOAN).</div>
+  `
+};
+
+function showStep(n) {
+  document.querySelectorAll('.tab').forEach((t, i) => t.classList.toggle('active', i === n - 1));
+  document.getElementById('screen').innerHTML = screens[n];
+}
+
+function showFail() {
+  document.getElementById('screen').innerHTML = `
+    <h2>[ManHinhThanhToan] Ngoại lệ UC2 (E1): Giao dịch Thanh toán Thất bại / Timeout</h2>
+    <div class="alert alert-err">✕ Giao dịch VNPay thất bại (Mã lỗi 24: Khách hàng hủy giao dịch hoặc quá thời gian 15 phút). Đơn hàng #DH20261211-001 vẫn ở trạng thái <code>CHO_THANH_TOAN</code>.</div>
+    <div style="display:flex; gap:10px;">
+      <button class="btn btn-primary" onclick="showStep(4)">Thử thanh toán lại / Đổi phương thức</button>
+      <button class="btn btn-outline" onclick="showStep(1)">Hủy đơn &amp; Hoàn tồn kho</button>
+    </div>
+  `;
+}
+
+showStep(1);
+</script>
+</body>
+</html>
