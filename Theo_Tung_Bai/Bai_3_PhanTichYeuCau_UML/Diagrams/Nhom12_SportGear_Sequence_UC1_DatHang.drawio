@@ -1,0 +1,33 @@
+<mxfile host="app.diagrams.net" modified="2026-12-11T07:30:00.000Z" agent="SportGear-Generator" version="24.7.17">
+  <diagram id="Nhom12_SportGear_Sequence_UC1_DatHang.drawio" name="SEQUENCE DIAGRAM — UC1: ĐẶT HÀNG &amp; ÁP MÃ GIẢM GIÁ">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lf_kh" value="Actor
+KhachHang" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_mh" value="&lt;&lt;boundary&gt;&gt;
+ManHinhDatHang" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="225" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_ctrl" value="&lt;&lt;control&gt;&gt;
+DatHangController" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="435" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_bt" value="&lt;&lt;entity&gt;&gt;
+BienTheSanPham" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="645" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_mgg" value="&lt;&lt;entity&gt;&gt;
+MaGiamGia" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="855" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_dh" value="&lt;&lt;entity&gt;&gt;
+DonHang" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1065" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="m0" value="1. guiYeuCauDatHang(danhSachSP, diaChi, maVoucher)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="95" y="140" as="sourcePoint" /><mxPoint x="290" y="140" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m1" value="2. taoDonHang(khachHangId, danhSachSP, maVoucher)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="290" y="185" as="sourcePoint" /><mxPoint x="500" y="185" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m2" value="3. giuTonKho(bienTheId, soLuong)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="500" y="235" as="sourcePoint" /><mxPoint x="710" y="235" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m3" value="4. ketQuaTonKho [hopLe]" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="710" y="275" as="sourcePoint" /><mxPoint x="500" y="275" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m4" value="5. kiemTraHopLe(maVoucher, tamTinh)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="500" y="340" as="sourcePoint" /><mxPoint x="920" y="340" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m5" value="6. tinhSoTienGiam() -&gt; tienGiam" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="920" y="380" as="sourcePoint" /><mxPoint x="500" y="380" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m6" value="7. taoMoi(khachHangId, chiTiets, tienGiam)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="500" y="455" as="sourcePoint" /><mxPoint x="1130" y="455" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m7" value="8. tinhTongTien()" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1130" y="495" as="sourcePoint" /><mxPoint x="1130" y="495" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m8" value="9. donHang (trangThai = CHO_THANH_TOAN)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1130" y="550" as="sourcePoint" /><mxPoint x="500" y="550" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m9" value="10. traVeDonHang(maDon, tongTien)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="500" y="600" as="sourcePoint" /><mxPoint x="290" y="600" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m10" value="11. hienThiKetQua() -&gt; Chuyển sang Thanh toán" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="290" y="650" as="sourcePoint" /><mxPoint x="95" y="650" as="targetPoint" /></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,56 @@
+<mxfile host="app.diagrams.net" modified="2026-12-11T07:30:00.000Z" agent="SportGear-Generator" version="24.7.17">
+  <diagram id="Nhom12_SportGear_UseCase.drawio" name="Use Case Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" value="Hệ thống TMĐT SportGear" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=15;fillColor=#f8fafc;strokeColor=#334155;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="250" y="30" width="760" height="750" as="geometry" /></mxCell>
+        <mxCell id="a_guest" value="KhachVangLai" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="90" y="120" width="36" height="64" as="geometry" /></mxCell>
+        <mxCell id="a_cust" value="KhachHang" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="90" y="340" width="36" height="64" as="geometry" /></mxCell>
+        <mxCell id="a_wh" value="NhanVienKho" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="90" y="560" width="36" height="64" as="geometry" /></mxCell>
+        <mxCell id="a_admin" value="QuanTriVien" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="90" y="700" width="36" height="64" as="geometry" /></mxCell>
+        <mxCell id="a_pay" value="&lt;&lt;external&gt;&gt;
+CongThanhToan" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1150" y="420" width="36" height="64" as="geometry" /></mxCell>
+        <mxCell id="a_ship" value="&lt;&lt;external&gt;&gt;
+DonViVanChuyen" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1150" y="620" width="36" height="64" as="geometry" /></mxCell>
+        <mxCell id="uc_search" value="Tìm kiếm &amp; Lọc
+sản phẩm thể thao" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="340" y="80" width="160" height="56" as="geometry" /></mxCell>
+        <mxCell id="uc_cart" value="Quản lý Giỏ hàng" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="340" y="175" width="160" height="52" as="geometry" /></mxCell>
+        <mxCell id="uc_auth" value="Xác thực tài khoản
+(Đăng nhập)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="680" y="160" width="170" height="56" as="geometry" /></mxCell>
+        <mxCell id="uc_order" value="UC1: Đặt hàng &amp;
+Áp mã giảm giá" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="400" y="290" width="175" height="62" as="geometry" /></mxCell>
+        <mxCell id="uc_voucher" value="Áp mã giảm giá
+(Voucher)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="700" y="275" width="165" height="56" as="geometry" /></mxCell>
+        <mxCell id="uc_pay" value="UC2: Thanh toán trực tuyến
+&amp; Xác nhận đơn hàng" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="400" y="425" width="195" height="64" as="geometry" /></mxCell>
+        <mxCell id="uc_vnpay" value="Thanh toán VNPay" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="730" y="370" width="150" height="46" as="geometry" /></mxCell>
+        <mxCell id="uc_momo" value="Thanh toán MoMo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="730" y="435" width="150" height="46" as="geometry" /></mxCell>
+        <mxCell id="uc_cod" value="Thanh toán COD" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="730" y="500" width="150" height="46" as="geometry" /></mxCell>
+        <mxCell id="uc_track" value="Theo dõi đơn hàng
+&amp; Giao vận" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="400" y="560" width="175" height="56" as="geometry" /></mxCell>
+        <mxCell id="uc_pack" value="Xử lý xuất kho &amp;
+Bàn giao vận chuyển" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="400" y="650" width="180" height="56" as="geometry" /></mxCell>
+        <mxCell id="uc_admin_cat" value="Quản lý Sản phẩm,
+Tồn kho &amp; Voucher" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1e3a8a;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="710" y="670" width="185" height="58" as="geometry" /></mxCell>
+        <mxCell id="e1" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="a_guest" target="uc_search"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;endFill=0;html=1;" edge="1" parent="1" source="a_cust" target="a_guest"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="a_cust" target="uc_cart"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="a_cust" target="uc_order"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="a_cust" target="uc_pay"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="a_cust" target="uc_track"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="a_wh" target="uc_pack"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="a_admin" target="uc_admin_cat"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="uc_pay" target="a_pay"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="uc_pack" target="a_ship"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" value="" style="endArrow=none;html=1;" edge="1" parent="1" source="uc_track" target="a_ship"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_inc1" value="&lt;&lt;include&gt;&gt;" style="dashed=1;endArrow=open;html=1;" edge="1" parent="1" source="uc_order" target="uc_auth"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_inc2" value="&lt;&lt;include&gt;&gt;" style="dashed=1;endArrow=open;html=1;" edge="1" parent="1" source="uc_pay" target="uc_auth"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_ext1" value="&lt;&lt;extend&gt;&gt;" style="dashed=1;endArrow=open;html=1;" edge="1" parent="1" source="uc_voucher" target="uc_order"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_gen1" value="" style="endArrow=block;endFill=0;html=1;" edge="1" parent="1" source="uc_vnpay" target="uc_pay"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_gen2" value="" style="endArrow=block;endFill=0;html=1;" edge="1" parent="1" source="uc_momo" target="uc_pay"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_gen3" value="" style="endArrow=block;endFill=0;html=1;" edge="1" parent="1" source="uc_cod" target="uc_pay"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

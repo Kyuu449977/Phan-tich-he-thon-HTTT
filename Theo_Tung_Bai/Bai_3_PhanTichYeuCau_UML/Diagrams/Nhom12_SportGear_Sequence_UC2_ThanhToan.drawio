@@ -1,0 +1,33 @@
+<mxfile host="app.diagrams.net" modified="2026-12-11T07:30:00.000Z" agent="SportGear-Generator" version="24.7.17">
+  <diagram id="Nhom12_SportGear_Sequence_UC2_ThanhToan.drawio" name="SEQUENCE DIAGRAM — UC2: THANH TOÁN TRỰC TUYẾN &amp; XÁC NHẬN ĐƠN HÀNG">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lf_kh" value="Actor
+KhachHang" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_mh" value="&lt;&lt;boundary&gt;&gt;
+ManHinhThanhToan" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="220" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_ctrl" value="&lt;&lt;control&gt;&gt;
+ThanhToanController" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="430" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_tt" value="&lt;&lt;entity&gt;&gt;
+ThanhToan" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="640" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_dh" value="&lt;&lt;entity&gt;&gt;
+DonHang" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="850" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="lf_cg" value="&lt;&lt;external&gt;&gt;
+CongThanhToan" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#f1f5f9;strokeColor=#334155;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1070" y="50" width="130" height="650" as="geometry" /></mxCell>
+        <mxCell id="m0" value="1. chonPhuongThuc(VNPay/MoMo/COD) &amp; xacNhanThanhToan()" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="95" y="140" as="sourcePoint" /><mxPoint x="285" y="140" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m1" value="2. khoiTaoGiaoDich(donHangId, phuongThuc)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="285" y="185" as="sourcePoint" /><mxPoint x="495" y="185" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m2" value="3. layThongTinDon(donHangId)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="495" y="230" as="sourcePoint" /><mxPoint x="915" y="230" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m3" value="4. donHang (CHO_THANH_TOAN, tongTien)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="915" y="270" as="sourcePoint" /><mxPoint x="495" y="270" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m4" value="5. taoBanGhiThanhToan(tongTien, DANG_XU_LY)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="495" y="315" as="sourcePoint" /><mxPoint x="705" y="315" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m5" value="6. guiYeuCauThanhToan(maDon, soTien)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="495" y="365" as="sourcePoint" /><mxPoint x="1135" y="365" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m6" value="7. webhookKetQua(maGiaoDich, THANH_CONG)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1135" y="415" as="sourcePoint" /><mxPoint x="495" y="415" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m7" value="8. xacNhanGiaoDich(THANH_CONG, maGiaoDich)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="495" y="470" as="sourcePoint" /><mxPoint x="705" y="470" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m8" value="9. capNhatTrangThai(DA_THANH_TOAN)" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="495" y="520" as="sourcePoint" /><mxPoint x="915" y="520" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m9" value="10. hienThiKetQua(THANH_CONG, maDon)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="495" y="585" as="sourcePoint" /><mxPoint x="285" y="585" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="m10" value="11. Thông báo đặt &amp; thanh toán thành công" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="285" y="640" as="sourcePoint" /><mxPoint x="95" y="640" as="targetPoint" /></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
